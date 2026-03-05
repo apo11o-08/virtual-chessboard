@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Chessboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>
+        Virtual Chessboard
+    </h1>
+    <div class="grid-container">
+            <!-- First label empty for grid-sake -->
+            <!-- Labels for columns -->
+            <!-- <button class="labels" onclick="changeMove()"></button> -->
+            <button class="labels"></button>
+
+
+            <button class="labels">1</button>
+            <button class="labels">2</button>
+            <button class="labels">3</button>
+            <button class="labels">4</button>
+            <button class="labels">5</button>
+            <button class="labels">6</button>
+            <button class="labels">7</button>
+            <button class="labels">8</button>
+
+            <button class="labels" onclick="updateBoard()"></button>
+
+
+        <button class="labels">a</button>
+        <img id = 'a1' onclick="input('a1')">
+        <img id = 'a2' onclick="input('a2')">
+        <img id = 'a3' onclick="input('a3')">
+        <img id = 'a4' onclick="input('a4')">
+        <img id = 'a5' onclick="input('a5')">
+        <img id = 'a6' onclick="input('a6')">
+        <img id = 'a7' onclick="input('a7')">
+        <img id = 'a8' onclick="input('a8')">
+        <button class="labels">a</button>
+
+        <button class="labels">b</button>
+        <img id = 'b1' onclick="input('b1')">
+        <img id = 'b2' onclick="input('b2')">
+        <img id = 'b3' onclick="input('b3')">
+        <img id = 'b4' onclick="input('b4')">
+        <img id = 'b5' onclick="input('b5')">
+        <img id = 'b6' onclick="input('b6')">
+        <img id = 'b7' onclick="input('b7')">
+        <img id = 'b8' onclick="input('b8')">
+        <button class="labels">b</button>
+
+        <button class="labels">c</button>
+        <img id = 'c1' onclick="input('c1')">
+        <img id = 'c2' onclick="input('c2')">
+        <img id = 'c3' onclick="input('c3')">
+        <img id = 'c4' onclick="input('c4')">
+        <img id = 'c5' onclick="input('c5')">
+        <img id = 'c6' onclick="input('c6')">
+        <img id = 'c7' onclick="input('c7')">
+        <img id = 'c8' onclick="input('c8')">
+        <button class="labels">c</button>
+
+        <button class="labels">d</button>
+        <img id = 'd1' onclick="input('d1')">
+        <img id = 'd2' onclick="input('d2')">
+        <img id = 'd3' onclick="input('d3')">
+        <img id = 'd4' onclick="input('d4')">
+        <img id = 'd5' onclick="input('d5')">
+        <img id = 'd6' onclick="input('d6')">
+        <img id = 'd7' onclick="input('d7')">
+        <img id = 'd8' onclick="input('d8')">
+        <button class="labels">d</button>
+
+        <button class="labels">e</button>
+        <img id = 'e1' onclick="input('e1')">
+        <img id = 'e2' onclick="input('e2')">
+        <img id = 'e3' onclick="input('e3')">
+        <img id = 'e4' onclick="input('e4')">
+        <img id = 'e5' onclick="input('e5')">
+        <img id = 'e6' onclick="input('e6')">
+        <img id = 'e7' onclick="input('e7')">
+        <img id = 'e8' onclick="input('e8')">
+        <button class="labels">e</button>
+
+        <button class="labels">f</button>
+        <img id = 'f1' onclick="input('f1')">
+        <img id = 'f2' onclick="input('f2')">
+        <img id = 'f3' onclick="input('f3')">
+        <img id = 'f4' onclick="input('f4')">
+        <img id = 'f5' onclick="input('f5')">
+        <img id = 'f6' onclick="input('f6')">
+        <img id = 'f7' onclick="input('f7')">
+        <img id = 'f8' onclick="input('f8')">
+        <button class="labels">f</button>
+
+        <button class="labels">g</button>
+        <img id = 'g1' onclick="input('g1')">
+        <img id = 'g2' onclick="input('g2')">
+        <img id = 'g3' onclick="input('g3')">
+        <img id = 'g4' onclick="input('g4')">
+        <img id = 'g5' onclick="input('g5')">
+        <img id = 'g6' onclick="input('g6')">
+        <img id = 'g7' onclick="input('g7')">
+        <img id = 'g8' onclick="input('g8')">
+        <button class="labels">g</button>
+
+        <button class="labels">h</button>
+        <img id = 'h1' onclick="input('h1')">
+        <img id = 'h2' onclick="input('h2')">
+        <img id = 'h3' onclick="input('h3')">
+        <img id = 'h4' onclick="input('h4')">
+        <img id = 'h5' onclick="input('h5')">
+        <img id = 'h6' onclick="input('h6')">
+        <img id = 'h7' onclick="input('h7')">
+        <img id = 'h8' onclick="input('h8')">
+        <button class="labels">h</button>
+
+        <!--Letter labels for the bottom-->
+        <button class="labels"></button>
+            
+        <button class="labels">1</button>
+        <button class="labels">2</button>
+        <button class="labels">3</button>
+        <button class="labels">4</button>
+        <button class="labels">5</button>
+        <button class="labels">6</button>
+        <button class="labels">7</button>
+        <button class="labels">8</button>
+
+        <button class="labels"></button>
+    </div>
+    
+    <div class="credit-text">
+        Created by Seth Diedricks, February 2023<br>Find me on:
+        <a href="https://github.com/apo11o-08"> github</a>
+    </div>
+
+    <script src="script.js">
+    </script>
+</body>
+</html>

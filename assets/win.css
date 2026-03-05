@@ -1,0 +1,34 @@
+.animate-me {
+    -webkit-animation: bgcolorchange 0.5s infinite; /* Chrome, Safari, Opera */ 
+    animation: 0.5s infinite bgcolorchange;
+  }
+  @keyframes bgcolorchange {
+    0% {
+      background-color: aqua;
+    }
+    25% {
+      background-color: green;
+    }
+    50% {
+      background-color: yellow;
+    }
+    75% {
+      background-color: blue;
+    }
+    100% {
+      background-color: red;
+    }
+  }
+
+  /* Chrome, Safari, Opera */
+ @-webkit-keyframes bgcolorchange {
+    0%   {background: red;}
+    25%  {background: yellow;}
+    75%  {background: green;}
+    100% {background: blue;}
+}
+
+h1{
+    font-size: 150px;
+    margin-left: 200px;
+}
